@@ -1,0 +1,11 @@
+06196b0b210c3834ca64d213dcce8bd77b602fd771b9637bd2d1cdec572b3a50  ./README.md
+77f0db61048a513de29609e383782509a2db1fe579b3e5e020634392a9ec0e83  ./artifacts/BOOTLOONGARCH64.EFI
+ba3acf3f4bb8f7d0e640d5c6a13daef907ed8aeb8c7cd790b97f48063b7a329a  ./artifacts/ventoy_loongarch64.efi
+2b81e984c166ce08913edd81af600f086839b6074aeb50c449905027be35a443  ./artifacts/vtoyutil_loongarch64.efi
+a64de7ca867703060f61891e0a098fc1f502fd05de823e6509f212a4643cc3be  ./docs/BUILD-STATUS.md
+d02a9f777ab609a954897bd9738bc3e771442f7aac6c02181a5c7440eca55e6f  ./scripts/LibcCompat.c
+dbd8d449515070fd2b737d74d024c2c063701f8bdc82124e5dc4a145613fc4e0  ./scripts/VentoyMinimal.dsc
+b3fd267512c92244ef09ee220c8435399ab5084e6ce30d27ed8366292fead6a7  ./scripts/build-loongarch-efi.sh
+ec20467d03966f883150c027ef43d3e805692f626ee5cf26907e26245e1272ea  ./source/Ventoy-loongarch-PR3809.tar.gz
+fd7f7bb66b1695c1119101b7fa2c1cf8bdb7a7197a74b981e6995aa23699c1ca  ./source/Ventoy-master.tar.gz
+b6d1cadb0a4f74ef20502cddb0332255751ad01847334501095b3e28c218f5b6  ./source/pr3809.diff
