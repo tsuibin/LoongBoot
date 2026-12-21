@@ -61,10 +61,16 @@ EDK2 新 stable 标签也包含 LoongArch64。社区 PR [ventoy/Ventoy#3809](htt
 
 已验证：核心 EFI 引导程序与 EDK2 应用可源码编译，产物为合法 LoongArch64 EFI，含正确 loongarch 路径。
 
-未完成（见 `docs/BUILD-STATUS.md`）：`iso9660_loongarch64.efi` / `udf_loongarch64.efi`（efifs）、
-完整磁盘镜像打包、LinuxGUI.loongarch64、真实 loongarch64 UEFI 硬件启动测试。
+**2026-12-21 更新**：已补齐社区空白的两个文件系统驱动 `iso9660_loongarch64.efi` /
+`udf_loongarch64.efi`（用 EDK2 + efifs 编译，连上游 PR3809 都没有），并组装出可 UEFI 启动的
+`LoongBoot-loong64.iso`（见 release `v1.1.19-loongarch64-iso` 与 `docs/LoongBoot-ISO-BUILD.md`）。
+QEMU + OVMF 实测走通 OVMF → GRUB 2.14 菜单 → chainloader 定位 ventoy.efi。
 
-因此当前是**"核心 EFI 组件已验证 + 上游实现参考"**的社区工作区，不是开箱即用的完整发行镜像。
+仍未完成（见 `docs/BUILD-STATUS.md` / `docs/LoongBoot-ISO-BUILD.md`）：chainload 进入 ventoy.efi
+在 QEMU 8.2 TCG 下报 Invalid Parameter（TCG 用户态缺陷，需真机/更新 QEMU）；完整 Ventoy 双分区
+（EFI+exFAT）发行盘封装、LinuxGUI.loongarch64、真实硬件启动测试。
+
+当前是**"核心 EFI 组件 + 可引导 ISO 已验证 + 上游实现参考"**的社区工作区，不是开箱即用的完整发行盘。
 
 致谢：loongarch 支持方案主要来自社区 PR [#3809](https://github.com/ventoy/Ventoy/pull/3809)（amazingfate）
 与 [#2955](https://github.com/ventoy/Ventoy/pull/2955)（opsiff）；基础项目 Ventoy 由 longpanda 发起。
